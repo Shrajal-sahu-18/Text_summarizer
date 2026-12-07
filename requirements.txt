@@ -1,0 +1,6 @@
+fastapi
+transformers
+uvicorn
+torch
+jinja2
+sentencepiece
